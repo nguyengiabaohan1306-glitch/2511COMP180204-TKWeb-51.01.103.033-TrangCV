@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.cv-container {
+  display: flex;
+  width: 900px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Cột trái */
+.left-column {
+  width: 40%;
+  background: #2c2c2c;
+  color: white;
+  padding: 30px;
+}
+
+.left-column h2 {
+  font-size: 16px;
+  border-bottom: 1px solid #777;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+.profile-pic img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.about, .contact, .reference {
+  text-align: justify;      
+  line-height: 1.6;         
+  margin-bottom: 20px;     
+}
+
+.about p {
+  text-align: justify;                
+}
+
+.left-column section {
+  margin-bottom: 20px;
+}
+/* --- Skill Bars --- */
+.skills .skill {
+  margin-bottom: 15px;
+}
+
+.skills span {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.skills .bar {
+  background: #777;
+  height: 6px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skills .fill {
+  background: #e0e0e0;
+  height: 100%;
+  border-radius: 5px 0 0 5px;
+}
+
+.skills ul, .reference ul {
+  list-style: none;
+}
+
+/* Cột phải */
+.right-column {
+  width: 60%;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #333;
+}
+
+header h3 {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.right-column h2 {
+  color: #222;
+  border-bottom: 2px solid #ddd;
+  margin: 20px 0 10px;
+  padding-bottom: 5px;
+}
+
+.item h4 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.item p {
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+ul li {
+  margin-left: 20px;
+  color: #444;
+  line-height: 1.6;
+}
